@@ -1,0 +1,116 @@
+{
+  "component": {
+    "header": {
+      "nav": {
+        "home": "Home",
+        "about": "About",
+        "contact": "Contact"
+      },
+      "language": {
+        "selectLabel": "Select Language",
+        "options": {
+          "tr": "Turkish",
+          "en": "English",
+          "de": "German"
+        }
+      }
+    },
+    "footer": {
+      "license": "MIT Licensed — Open Source Project",
+      "contactVia": "Contact via",
+      "linkedin": "LinkedIn"
+    },
+    "contactForm": {
+      "labels": {
+        "name": "Name",
+        "surname": "Surname",
+        "email": "Email",
+        "phone": "Phone",
+        "subject": "Subject",
+        "content": "Message"
+      },
+      "placeholders": {
+        "selectSubject": "Select a subject"
+      },
+      "subjects": {
+        "support": "Technical Support",
+        "feedback": "Feedback",
+        "collaboration": "Collaboration",
+        "other": "Other"
+      },
+      "actions": {
+        "send": "Send",
+        "clear": "Clear"
+      }
+    }
+  },
+  "features": {
+    "home": {
+      "title": "Build. Collaborate. Deploy.",
+      "subtitle": "A professional Next.js 15 + MUI 7 architecture built for modern teams.",
+      "cloneBtn": "Copy Repository",
+      "items": [
+        {
+          "title": "🧩 Feature-Based Architecture",
+          "desc": "Each feature is isolated to ensure scalability and clean code separation."
+        },
+        {
+          "title": "🌐 Internationalization (i18n)",
+          "desc": "Integrated with next-intl for dynamic multilingual routing and translations."
+        },
+        {
+          "title": "🎨 Custom MUI Theme",
+          "desc": "Fully customized MUI theme with color tokens, typography, and dark mode."
+        },
+        {
+          "title": "📖 Storybook Integration",
+          "desc": "Reusable components documented and previewed through Storybook."
+        },
+        {
+          "title": "⚡ Next.js 15 (App Router)",
+          "desc": "Built using the latest Next.js features like layouts, server components, and routing."
+        },
+        {
+          "title": "💪 TypeScript Support",
+          "desc": "Strict typing, path aliases, and component-level type safety included."
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "title": "About This Project",
+        "subtitle": "A modern, scalable, and developer-friendly architecture built with Next.js 15, MUI 7, and next-intl."
+      },
+      "purpose": {
+        "title": "Project Purpose",
+        "content": "This project provides a solid foundation for modern frontend applications. It’s designed to accelerate development with a consistent structure, theme customization, and built-in i18n support."
+      },
+      "technologies": {
+        "title": "Technologies Used",
+        "content": "Built with Next.js 15 for performance, MUI 7 for design, and Emotion for styling. It also integrates next-intl for multilingual support and Storybook for component-driven UI development."
+      },
+      "structure": {
+        "title": "Folder Structure Overview",
+        "code": "/src\n├── /app              → Next.js App Router pages & layouts\n├── /components       → Reusable UI components (Header, Footer, etc.)\n├── /features         → Feature-based modules (home, about, contact)\n├── /modules          → Shared utilities and UI (e.g., FormField)\n├── /hooks            → Custom React hooks (e.g., useLanguage)\n├── /i18n             → next-intl configuration and routing\n├── /messages         → Translation JSON files (tr, en, de)\n├── /theme            → MUI Theme setup, tokens, and stories\n└── /types            → Global TypeScript definitions"
+      },
+      "design": {
+        "featureBased": {
+          "title": "Feature-Based Approach",
+          "content": "Each feature (like “Contact” or “Home”) includes its own components, hooks, and styles — keeping the codebase organized, modular, and scalable for larger teams."
+        },
+        "importance": {
+          "title": "Why It Matters",
+          "content": "A clear structure reduces complexity, enhances collaboration, and improves maintainability — especially for international or UI-heavy applications."
+        }
+      },
+      "cta": {
+        "text": "Want to learn more or collaborate?",
+        "button": "Contact Us"
+      }
+    },
+    "contact": {
+      "title": "Get in Touch",
+      "subtitle": "We’d love to hear from you. Fill out the form and we’ll get back to you soon."
+    }
+  }
+}

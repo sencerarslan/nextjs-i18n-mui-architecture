@@ -1,0 +1,116 @@
+{
+  "component": {
+    "header": {
+      "nav": {
+        "home": "Startseite",
+        "about": "Über uns",
+        "contact": "Kontakt"
+      },
+      "language": {
+        "selectLabel": "Sprache wählen",
+        "options": {
+          "tr": "Türkisch",
+          "en": "Englisch",
+          "de": "Deutsch"
+        }
+      }
+    },
+    "footer": {
+      "license": "MIT Lizenziert — Open Source Projekt",
+      "contactVia": "Kontakt über",
+      "linkedin": "LinkedIn"
+    },
+    "contactForm": {
+      "labels": {
+        "name": "Vorname",
+        "surname": "Nachname",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "subject": "Betreff",
+        "content": "Nachricht"
+      },
+      "placeholders": {
+        "selectSubject": "Thema auswählen"
+      },
+      "subjects": {
+        "support": "Technischer Support",
+        "feedback": "Feedback",
+        "collaboration": "Zusammenarbeit",
+        "other": "Sonstiges"
+      },
+      "actions": {
+        "send": "Senden",
+        "clear": "Löschen"
+      }
+    }
+  },
+  "features": {
+    "home": {
+      "title": "Build. Collaborate. Deploy.",
+      "subtitle": "Eine professionelle Next.js 15 + MUI 7 Architektur für moderne Teams.",
+      "cloneBtn": "Repository kopieren",
+      "items": [
+        {
+          "title": "🧩 Feature-Based Architektur",
+          "desc": "Jedes Feature ist isoliert, um Skalierbarkeit und saubere Code-Struktur zu gewährleisten."
+        },
+        {
+          "title": "🌐 Internationalisierung (i18n)",
+          "desc": "Integration mit next-intl für dynamisches mehrsprachiges Routing und Übersetzungen."
+        },
+        {
+          "title": "🎨 Benutzerdefiniertes MUI Theme",
+          "desc": "Vollständig angepasstes MUI Theme mit Farbtokens, Typografie und Dark Mode."
+        },
+        {
+          "title": "📖 Storybook Integration",
+          "desc": "Wiederverwendbare Komponenten dokumentiert und in Storybook dargestellt."
+        },
+        {
+          "title": "⚡ Next.js 15 (App Router)",
+          "desc": "Aufgebaut mit den neuesten Next.js Features wie Layouts, Server Components und Routing."
+        },
+        {
+          "title": "💪 TypeScript Unterstützung",
+          "desc": "Strikte Typisierung, Pfad-Aliase und sichere Komponententypen integriert."
+        }
+      ]
+    },
+    "about": {
+      "hero": {
+        "title": "Über dieses Projekt",
+        "subtitle": "Eine moderne, skalierbare und entwicklerfreundliche Architektur mit Next.js 15, MUI 7 und next-intl."
+      },
+      "purpose": {
+        "title": "Projektzweck",
+        "content": "Dieses Projekt bietet eine solide Grundlage für moderne Frontend-Anwendungen. Es wurde entwickelt, um die Entwicklung durch konsistente Struktur, Theme-Anpassung und integrierte i18n-Unterstützung zu beschleunigen."
+      },
+      "technologies": {
+        "title": "Verwendete Technologien",
+        "content": "Erstellt mit Next.js 15 für Leistung, MUI 7 für Design und Emotion für Styling. Integriert next-intl für Mehrsprachigkeit und Storybook für komponentenbasiertes UI-Development."
+      },
+      "structure": {
+        "title": "Verzeichnisstruktur Übersicht",
+        "code": "/src\n├── /app              → Next.js App Router pages & layouts\n├── /components       → Reusable UI components (Header, Footer, etc.)\n├── /features         → Feature-based modules (home, about, contact)\n├── /modules          → Shared utilities and UI (e.g., FormField)\n├── /hooks            → Custom React hooks (e.g., useLanguage)\n├── /i18n             → next-intl configuration and routing\n├── /messages         → Translation JSON files (tr, en, de)\n├── /theme            → MUI Theme setup, tokens, and stories\n└── /types            → Global TypeScript definitions"
+      },
+      "design": {
+        "featureBased": {
+          "title": "Feature-Based Ansatz",
+          "content": "Jedes Feature (z. B. „Contact“ oder „Home“) enthält eigene Komponenten, Hooks und Styles – für saubere, modulare und skalierbare Codebasis."
+        },
+        "importance": {
+          "title": "Warum das wichtig ist",
+          "content": "Eine klare Struktur reduziert Komplexität, verbessert die Zusammenarbeit und erleichtert die Wartung – besonders bei internationalen oder UI-lastigen Projekten."
+        }
+      },
+      "cta": {
+        "text": "Möchten Sie mehr erfahren oder zusammenarbeiten?",
+        "button": "Kontaktieren Sie uns"
+      }
+    },
+    "contact": {
+      "title": "Kontaktieren Sie uns",
+      "subtitle": "Wir freuen uns auf Ihre Nachricht. Füllen Sie das Formular aus und wir melden uns bald bei Ihnen."
+    }
+  }
+}
