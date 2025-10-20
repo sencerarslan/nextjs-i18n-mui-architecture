@@ -15,7 +15,6 @@ export default function AppTheme(props: AppThemeProps): React.JSX.Element {
 
   const theme = React.useMemo(() => {
     return extendTheme({
-      cssVarPrefix: 'mui',
       colorSchemes: {
         light: {
           palette: colorTokens,

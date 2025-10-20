@@ -1,6 +1,6 @@
-import "@mui/material/styles";
+import '@mui/material/styles';
 
-declare module "@mui/material/styles" {
+declare module '@mui/material/styles' {
   interface Palette {
     colors: {
       blue: Record<number | string, string>;
@@ -19,10 +19,33 @@ declare module "@mui/material/styles" {
       neutrals?: Record<number | string, string>;
     };
   }
-  interface Theme {
-    custom: typeof custom;
+
+  interface CustomTokens {
+    radius?: {
+      xs?: string;
+      sm?: string;
+      md?: string;
+      lg?: string;
+      xl?: string;
+      xxl?: string;
+    };
+    shadow?: {
+      xs?: string;
+      sm?: string;
+      md?: string;
+      lg?: string;
+      xl?: string;
+      xxl?: string;
+    };
   }
+  interface Theme {
+    custom: typeof CustomTokens;
+  }
+
   interface ThemeOptions {
-    custom?: typeof custom;
+    custom?: typeof CustomTokens;
+  }
+  interface CssVarsThemeOptions {
+    custom?: typeof customTokens;
   }
 }
