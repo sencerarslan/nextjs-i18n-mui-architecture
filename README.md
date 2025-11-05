@@ -153,7 +153,7 @@ Preview reusable components with props and design variations interactively.
 | Path       | Description                                                        |
 | ---------- | ------------------------------------------------------------------ |
 | `/`        | **Home Page** — Overview and feature cards                         |
-| `/about`   | **About Page** — Project purpose, structure, and design philosophy |
+| `/about-us`   | **About Page** — Project purpose, structure, and design philosophy |
 | `/contact` | **Contact Page** — GitHub-inspired dark form layout                |
 
 ---
